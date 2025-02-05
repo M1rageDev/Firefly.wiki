@@ -2,6 +2,8 @@
 
 These configs are used to define how the effects look for individual celestial bodies, like planets or moons. The reentry plasma changes color depending on the atmosphere composition and a few other factors.
 
+Firefly will use the default config (which is the same as the one used for Kerbin) if it doesn't find a custom one.
+
 Here's a template config, taken from Duna:
 ```
 ATMOFX_BODY

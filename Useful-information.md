@@ -12,6 +12,7 @@ Kerbin | `Oxygen`<br>`Nitrogen`<br>`Small amount of Argon`
 Duna | `Carbon Dioxide`<br>`Small amount of Nitrogen`
 Jool | `Hydrogen`<br>`Helium`<br>`Chlorine`
 Laythe | Same as Kerbin
+
 Source: Kerbal Space Program wiki, and some guessing
 
 RSS:
@@ -24,6 +25,7 @@ Jupiter | `89% Hydrogen`<br>`10% Helium`
 Saturn | `96% Hydrogen`<br>`3% Helium`
 Uranus | `83% Hydrogen`<br>`15% Helium`<br>`2% Methane`
 Neptune | `80% Hydrogen`<br>`19% Helium`<br>`1% Methane`
+
 Source: Wikipedia and others
 
 ## Periodic table of plasma colors

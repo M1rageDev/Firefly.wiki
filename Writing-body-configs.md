@@ -4,6 +4,8 @@ These configs are used to define how the effects look for individual celestial b
 
 For deciding the colors of your configs, **thunderchild** has made a periodic table of plasma colors, make sure to check it out [here](https://github.com/M1rageDev/Firefly/wiki/Useful-information#periodic-table-of-plasma-colors)!
 
+**The glow colors should usually stay unchanged.**
+
 Firefly will use the default config (which is the same as the one used for Kerbin) if it doesn't find a custom one.
 
 Here's a template config, taken from Duna:

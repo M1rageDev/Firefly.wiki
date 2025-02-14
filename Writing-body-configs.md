@@ -13,16 +13,16 @@ Here's a template config, taken from Duna:
 ATMOFX_BODY
 {
 	name = Duna
-	strength_multiplier = 1
+	strength_multiplier = 0.5
 	
 	length_multiplier = 1
 	opacity_multiplier = 1
 	wrap_fresnel_modifier = 0
 	
-	particle_threshold = 1200
+	particle_threshold = 1350
 	
 	streak_probability = 0.07
-	streak_threshold = -0.2
+	streak_threshold = -0.5
 	
 	Color
 	{

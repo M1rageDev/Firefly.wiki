@@ -4,7 +4,7 @@ Planet pack configs are configs, which can modify multiple bodies at once. These
 
 Here's a template config (taken from RSS):
 ```
-ATMOFX_PLANET_PACK:NEEDS[RealSolarSystem]
+ATMOFX_PLANET_PACK:NEEDS[RealSolarSystem|SolSystem]
 {
 	name = RSS_Configs
 	

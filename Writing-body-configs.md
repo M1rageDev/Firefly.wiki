@@ -62,7 +62,7 @@ The current version is **5**.
 - **wrap_fresnel_modifier** - Modifier for the wrap layer's fresnel effect, bigger values make the wrap layer more opaque in front of the spacecraft
 - **particle_threshold** - The airspeed threshold in m/s for particles to appear
 - **streak_probability** - This gets added to the streak probability of the trail. Should be very low, look in the built-in configs for reference
-- **streak_threshold** - This gets added to the streak strength threshold of the trail, which is 0.5 when this is left at 0. Overall range is 0-1, where 1 is 4000 and 0 is 0
+- **streak_threshold** - This gets added to the streak strength threshold of the trail, which is 0.5 when this is left at 0. Overall range is 0-1, where 1 is 4000 and 0 is 0, in same units as effect strength
 
 ## Color explanations
 Each color is composed of 4 values, RGB and HDR intensity. The final color is the result of `RGB * (2^intensity)`

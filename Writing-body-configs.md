@@ -6,6 +6,8 @@ For deciding the colors of your configs, **thunderchild** has made a periodic ta
 
 **The glow colors should usually stay unchanged.**
 
+If you want to leave a field at the default value, then you can just not write it at all (except for colors).
+
 Firefly will use the default config (which looks the same as the one used for Kerbin) if it doesn't find a custom one.
 
 Here's a template config, taken from Duna:
@@ -19,6 +21,8 @@ ATMOFX_BODY
 	
 	length_multiplier = 1
 	opacity_multiplier = 1
+	glow_multiplier = 1
+	wrap_opacity_multiplier = 1
 	wrap_fresnel_modifier = 0
 	
 	particle_threshold = 1350
@@ -42,6 +46,7 @@ ATMOFX_BODY
 		shockwave = 34 41 191 3
 	}
 }
+
 ```
 
 ## Versioning

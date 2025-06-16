@@ -23,4 +23,4 @@ ATMOFX_PART
 
 ## Color
 The actual color overrides are the same as the ones from planet configs.
-When you don't want to override a certain color property, you can not write it at all or write "null" / "default" instead of the actual color, as shown in the template config above
+When you don't want to override a certain color property, you can either just not write it at all or write "null" / "default" instead of the actual color, as shown in the template config above

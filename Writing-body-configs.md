@@ -45,8 +45,9 @@ ATMOFX_BODY
 ```
 
 ## Versioning
-The config standard can (and does) change with updates, so you have to specify which config version are your configs written for.
-The current version is **5**.
+The config standard can change with updates, so you have to specify which config version are your configs written for.
+Firefly won't load configs which are written for a version that doesn't match with the mod's install, and it will display an error message in the Error Manager window (the mod will still work normally though).
+The current version is # 5.
 
 ## Value explanations
 - **name** - This is the name of the celestial body that this config gets applied to

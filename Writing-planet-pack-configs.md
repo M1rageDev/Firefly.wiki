@@ -8,7 +8,7 @@ ATMOFX_PLANET_PACK:NEEDS[RealSolarSystem]
 {
 	name = RSS_Configs
 	
-	speed_multiplier = 1
+	strength_multiplier = 1
 	transition_offset = 0.2
 	
 	affected_bodies = Venus, Earth, Mars, Jupiter, Saturn, Titan, Uranus, Neptune
